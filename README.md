@@ -1,4 +1,4 @@
-Yerik
+this pages is a prototype almost the final product 
 <html lang="en">
 <head>
 <meta charset="UTF-8">
