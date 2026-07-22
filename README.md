@@ -1,4 +1,4 @@
-this pages is a prototype almost the final product 
+
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -634,6 +634,7 @@ this pages is a prototype almost the final product
 
 <footer>
   UTN — FACULTY OF HEALTH SCIENCES · NUTRITION CHART SERIES · FOR PERSONAL USE, NOT A CLINICAL PRESCRIPTION
+  THIS PAGE IS ALMOST THE PRODUCT FINAL ITS A PROTOTYPE!!! - THIS PAGE IS ALMOST THE PRODUCT FINAL ITS A PROTOTYPE!!! - THIS PAGE IS ALMOST THE PRODUCT FINAL ITS A PROTOTYPE!!!
 </footer>
 
 <script>
